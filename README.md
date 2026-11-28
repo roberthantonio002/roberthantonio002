@@ -1,12 +1,12 @@
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:38BDF8&height=160&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Banner Superior" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColor_list=0,10,20,40&gradientColor=1E293B,0284C7,38BDF8&height=180&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=Desenvolvedor%20Front-End%20%26%20Web%20Designer&descAlignY=70&descSize=16&descColor=BAE6FD" alt="Banner Superior" />
 </div>
 
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Criando+experi%C3%AAncias+web+r%C3%A1pidas+e+responsivas" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Criando+experi%C3%AAncias+web+de+alta+performance" alt="Typing SVG" />
   </a>
 </div>
 
@@ -94,5 +94,5 @@
 
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E293B,100:0D1117&height=100&section=footer" alt="Banner Inferior" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColor_list=0,50,100&gradientColor=38BDF8,0284C7,1E293B&height=100&section=footer" alt="Banner Inferior" />
 </div>
