@@ -1,5 +1,10 @@
+
 <div align="center">
-  <h1>Olá, eu sou Roberth Antonio 👋</h1>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:38BDF8&height=160&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Banner Superior" />
+</div>
+
+
+<div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Criando+experi%C3%AAncias+web+r%C3%A1pidas+e+responsivas" alt="Typing SVG" />
   </a>
@@ -9,10 +14,10 @@
 
 ## Sobre mim
 
-- 💻 Focado no desenvolvimento de **interfaces modernas, responsivas e de alta performance**.
-- 🛠️ Especialista em estruturação web com **HTML5, CSS3, JavaScript (Vanilla) e Git/GitHub**.
-- 🚀 Apaixonado por criar soluções digitais otimizadas (SEO, performance e experiência do usuário).
-- 🌐 Experiência prática na criação de catálogos digitais de alta conversão integrados com Cloudflare Pages.
+- Focado no desenvolvimento de **interfaces modernas, responsivas e de alta performance**.
+- Especialista em estruturação web com **HTML5, CSS3, JavaScript (Vanilla) e Git/GitHub**.
+- Apaixonado por criar soluções digitais otimizadas (SEO, performance e experiência do usuário).
+- Experiência prática na criação de catálogos digitais de alta conversão integrados com Cloudflare Pages.
 
 <br/>
 
@@ -31,9 +36,15 @@
 
 ## Projeto em Destaque
 
-> **💎 Aline Joias — Catálogo Digital**  
-> Catálogo responsivo de semijoias desenvolvido com HTML5, CSS3 e JavaScript puro, com filtros dinâmicos, busca instantânea, integração direta com WhatsApp e otimização máxima de performance no Cloudflare Pages.  
-> 🔗 **Acesse o projeto online:** [alinejoias.pages.dev](https://alinejoias.pages.dev/)
+<div align="center">
+  <a href="https://github.com/roberthantonio002/AlineJoias" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=roberthantonio002&repo=AlineJoias&theme=dark&bg_color=0D1117&border_color=38BDF8&title_color=38BDF8&icon_color=38BDF8" alt="Repositório AlineJoias" />
+  </a>
+  <br/><br/>
+  <a href="https://alinejoias.pages.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Acessar_Cat%C3%A1logo_Online-alinejoias.pages.dev-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=0D1117" alt="Site Online" />
+  </a>
+</div>
 
 <br/>
 
@@ -47,7 +58,23 @@
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=roberthantonio002&theme=dark&background=0D1117&border=30363D&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=roberthantonio002&theme=dark&background=0D1117&border_color=30363D&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+## Gráfico de Atividade
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roberthantonio002&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+</div>
+
+<br/>
+
+## Conquistas
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=roberthantonio002&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
 </div>
 
 <br/>
@@ -55,10 +82,17 @@
 ## Onde me encontrar
 
 <div align="center">
-  <a href="[COLOQUE_SEU_LINK_DO_LINKEDIN_AQUI]" target="_blank">
+  <a href="www.linkedin.com/in/roberth-antonio-843148427" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/[SEU_INSTAGRAM_AQUI]" target="_blank">
+  <a href="https://instagram.com/roberth_nogueira" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+</div>
+
+<br/>
+
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E293B,100:0D1117&height=100&section=footer" alt="Banner Inferior" />
 </div>
