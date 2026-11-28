@@ -1,6 +1,6 @@
 <div align="center">
   
-  # Roberth Antonio
+  # <span style="color: #38BDF8;">Roberth Antonio</span>
   
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Focado+em+alta+performance+e+experi%C3%AAncia+digital" alt="Typing SVG" />
@@ -55,30 +55,14 @@
 ### Estatísticas do GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=roberthantonio002&show_icons=true&theme=dark&bg_color=0D1117&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roberthantonio002&layout=compact&langs_count=6&theme=dark&bg_color=0D1117&border_color=30363D&title_color=38BDF8" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=roberthantonio002&show_icons=true&theme=dark&bg_color=0D1117&border_color=0284C7&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roberthantonio002&layout=compact&langs_count=6&theme=dark&bg_color=0D1117&border_color=0284C7&title_color=38BDF8" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=roberthantonio002&theme=dark&background=0D1117&border=30363D&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
----
-
-### Gráfico de Atividade
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roberthantonio002&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
----
-
-### Conquistas
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=roberthantonio002&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com?user=roberthantonio002&theme=dark&background=0D1117&border=0284C7&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 ---
@@ -86,11 +70,11 @@
 ### Contato
 
 <div align="center">
-  <a href="www.linkedin.com/in/roberth-antonio-843148427" target="_blank">
+  <a href="[COLOQUE_SEU_LINK_DO_LINKEDIN_AQUI]" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/roberth_nogueira" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://instagram.com/[SEU_INSTAGRAM_AQUI]" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-0284C7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </div>
 
