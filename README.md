@@ -27,8 +27,10 @@
 
 ### Formação & Cursos
 
-- **Cursando Bacharelado em Engenharia de Software** — Universidade do Contestado (UnC)
-- **Formação Técnica em Programação** — Senac-SC (Desenvolvimento Front-end, Back-end, Sistemas em Java e Banco de Dados)
+- **Cursando Engenharia de Software** — Universidade do Contestado (UnC)
+- **Desenvolvimento Web com Inteligência Artificial** — Front-end, Back-end, Metodologias Ágeis, Prototipação com IA, DevOps e Desenvolvimento Apoiado por IA 
+- **Programador de Sistemas** — Senac-SC (Sistemas de Informação, Banco de Dados, Testes/Manutenção e Projeto Integrador)
+- **Segurança da Informação** — Fundamentos de proteção de dados e boas práticas em sistemas
 
 ---
 
