@@ -1,22 +1,18 @@
+<!-- BANNER SUPERIOR EM DEGRADÉ AZUL MODERNO -->
 <div align="center">
-  
-  # <span style="color: #38BDF8;">Roberth Antonio</span>
-  
-  <br>
-  
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="120" alt="divider">
-
-  <br><br>
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Focado+em+alta+performance+e+experi%C3%AAncia+digital" alt="Typing SVG" />
-  </a>
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColor_list=0,30,100&gradientColor=0D1117,0284C7,38BDF8&height=180&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Desenvolvedor%20Front-End%20%26%20Web%20Designer&descAlignY=68&descSize=16&descColor=BAE6FD" alt="Banner Superior" />
 </div>
 
----
+<!-- ANIMAÇÃO DE DIGITAÇÃO -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Focado+em+alta+performance+e+experi%C3%AAncia+digital" alt="Typing SVG" />
+  </a>
+</div>
 
-### <span style="color: #38BDF8;">✦</span> Sobre mim
+<br>
+
+### Sobre mim
 
 - **Atuação:** Focado no desenvolvimento de interfaces modernas, responsivas e de alta performance.
 - **Especialidade:** Estruturação web limpa utilizando HTML5, CSS3, JavaScript (Vanilla) e Git/GitHub.
@@ -25,7 +21,7 @@
 
 ---
 
-### <span style="color: #38BDF8;">✦</span> Tecnologias & Ferramentas
+### Tecnologias & Ferramentas
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -38,7 +34,7 @@
 
 ---
 
-### <span style="color: #38BDF8;">✦</span> Projeto em Destaque
+### Projeto em Destaque
 
 <div align="center">
   
@@ -58,7 +54,7 @@
 
 ---
 
-### <span style="color: #38BDF8;">✦</span> Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=roberthantonio002&show_icons=true&theme=dark&bg_color=0D1117&border_color=0284C7&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
@@ -73,18 +69,19 @@
 
 ---
 
-### <span style="color: #38BDF8;">✦</span> Contato
+### Contato
 
 <div align="center">
-  <a href="www.linkedin.com/in/roberth-antonio-843148427" target="_blank">
+  <a href="https://www.linkedin.com/in/roberth-antonio-843148427" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/roberth_nogueira" target="_blank">
+  <a href="https://www.instagram.com/roberth_nogueira" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-0284C7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 
   <br><br>
   
+  <!-- Linha divisória em azul no rodapé -->
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="150" alt="divider">
 
 </div>
