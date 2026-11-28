@@ -1,6 +1,10 @@
 <div align="center">
   
-  # Roberth Antonio
+  <div style="background: linear-gradient(135deg, rgba(2, 132, 199, 0.15) 0%, rgba(13, 17, 23, 0.9) 100%); border: 1px solid #0284C7; padding: 25px; border-radius: 12px; box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);">
+    <h1 style="margin: 0; color: #38BDF8; font-size: 38px; text-shadow: 0 0 10px rgba(56, 189, 248, 0.4);">Roberth Antonio</h1>
+  </div>
+  
+  <br>
   
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="140" alt="divider">
 
