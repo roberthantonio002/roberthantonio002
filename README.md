@@ -1,12 +1,7 @@
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20Front-End%20%26%20Web%20Designer&descAlignY=58&descSize=16" alt="Banner" />
-</div>
-
-
-<div align="center">
+  <h1>Olá, eu sou Roberth Antonio 👋</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+Roberth+Antonio;Desenvolvedor+Front-End+%26+Criador+Digital;Transformando+ideias+em+experi%C3%AAncias+web" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Criando+experi%C3%AAncias+web+r%C3%A1pidas+e+responsivas" alt="Typing SVG" />
   </a>
 </div>
 
@@ -34,13 +29,11 @@
 
 <br/>
 
-## Projetos em Destaque
+## Projeto em Destaque
 
-<div align="center">
-  <a href="https://github.com/roberthantonio002/Aline-Joias">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=roberthantonio002&repo=Aline-Joias&theme=dark&bg_color=0D1117&border_color=30363D&title_color=38BDF8&icon_color=38BDF8" alt="Projeto Aline Joias" />
-  </a>
-</div>
+> **💎 Aline Joias — Catálogo Digital**  
+> Catálogo responsivo de semijoias desenvolvido com HTML5, CSS3 e JavaScript puro, com filtros dinâmicos, busca instantânea, integração direta com WhatsApp e otimização máxima de performance no Cloudflare Pages.  
+> 🔗 **Acesse o projeto online:** [alinejoias.pages.dev](https://alinejoias.pages.dev/)
 
 <br/>
 
@@ -59,46 +52,13 @@
 
 <br/>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roberthantonio002&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
-<br/>
-
-## Conquistas
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=roberthantonio002&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-## Contribuições
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roberthantonio002/roberthantonio002/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roberthantonio002/roberthantonio002/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/roberthantonio002/roberthantonio002/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-<br/>
-
 ## Onde me encontrar
 
 <div align="center">
-  <a href="www.linkedin.com/in/roberth-antonio-843148427" target="_blank">
+  <a href="[COLOQUE_SEU_LINK_DO_LINKEDIN_AQUI]" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/roberth_nogueira" target="_blank">
+  <a href="https://instagram.com/[SEU_INSTAGRAM_AQUI]" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-</div>
-
-<br/>
-
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" alt="Footer" />
 </div>
