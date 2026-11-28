@@ -1,16 +1,20 @@
-<!-- BANNER SUPERIOR EM DEGRADÉ AZUL MODERNO -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColor_list=0,30,100&gradientColor=0D1117,0284C7,38BDF8&height=180&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Desenvolvedor%20Front-End%20%26%20Web%20Designer&descAlignY=68&descSize=16&descColor=BAE6FD" alt="Banner Superior" />
-</div>
-
-<!-- ANIMAÇÃO DE DIGITAÇÃO -->
-<div align="center">
+  
+  # <span style="color: #38BDF8;">Roberth Antonio</span>
+  
+  <br>
+  
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Focado+em+alta+performance+e+experi%C3%AAncia+digital" alt="Typing SVG" />
   </a>
+
+  <br><br>
+  
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="120" alt="divider">
+
 </div>
 
-<br>
+---
 
 ### Sobre mim
 
@@ -81,7 +85,6 @@
 
   <br><br>
   
-  <!-- Linha divisória em azul no rodapé -->
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="150" alt="divider">
 
 </div>
