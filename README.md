@@ -1,8 +1,8 @@
-<div align="center">
+<div align="center" style="position: relative; padding: 40px 20px; background-image: url('https://raw.githubusercontent.com/roberthantonio002/roberthantonio002/main/background.png'); background-size: cover; background-position: center; border-radius: 12px; border: 1px solid #0284C7;">
   
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColor_list=0,30,100&gradientColor=0D1117,0284C7,38BDF8&height=180&section=header&text=Roberth%20Antonio&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Desenvolvedor%20Full-Stack%20%26%20Criador%20de%20Sites&descAlignY=68&descSize=16&descColor=BAE6FD" alt="Banner Superior" />
-
-  <br><br>
+  <h1 style="margin: 0; color: #FFFFFF; font-size: 42px; text-shadow: 0 0 15px #38BDF8;">Roberth Antonio</h1>
+  
+  <br>
   
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="140" alt="divider">
 
