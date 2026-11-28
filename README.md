@@ -1,32 +1,31 @@
 <div align="center">
   
-  # Roberth Antonio
+  # <span style="color: #38BDF8;">Roberth Antonio</span>
   
   <br>
   
-  <!-- Linha de detalhe em azul abaixo do nome -->
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="100" alt="divider">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="120" alt="divider">
 
   <br><br>
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Focado+em+alta+performance+e+experi%C3%AAncia+digital" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Front-End+%26+Web+Designer;Especialista+em+HTML5%2C+CSS3+e+JavaScript;Focado+em+alta+performance+e+experi%C3%AAncia+digital" alt="Typing SVG" />
   </a>
 
 </div>
 
 ---
 
-### Sobre mim
+### <span style="color: #38BDF8;">✦</span> Sobre mim
 
-- Atuando no desenvolvimento de **interfaces modernas, responsivas e de alta performance**.
-- Especialista em estruturação web com **HTML5, CSS3, JavaScript (Vanilla) e Git/GitHub**.
-- Focado na criação de soluções digitais otimizadas para SEO, velocidade e usabilidade.
-- Experiência prática na entrega de projetos reais integrados com Cloudflare Pages.
+- **Atuação:** Focado no desenvolvimento de interfaces modernas, responsivas e de alta performance.
+- **Especialidade:** Estruturação web limpa utilizando HTML5, CSS3, JavaScript (Vanilla) e Git/GitHub.
+- **Objetivo:** Criar soluções digitais altamente otimizadas para SEO, velocidade de carregamento e usabilidade.
+- **Experiência:** Entrega prática de projetos reais de alta conversão integrados com Cloudflare Pages.
 
 ---
 
-### Tecnologias & Ferramentas
+### <span style="color: #38BDF8;">✦</span> Tecnologias & Ferramentas
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -39,7 +38,7 @@
 
 ---
 
-### Projeto em Destaque
+### <span style="color: #38BDF8;">✦</span> Projeto em Destaque
 
 <div align="center">
   
@@ -59,7 +58,7 @@
 
 ---
 
-### Estatísticas do GitHub
+### <span style="color: #38BDF8;">✦</span> Estatísticas do GitHub
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=roberthantonio002&show_icons=true&theme=dark&bg_color=0D1117&border_color=0284C7&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
@@ -74,7 +73,7 @@
 
 ---
 
-### Contato
+### <span style="color: #38BDF8;">✦</span> Contato
 
 <div align="center">
   <a href="www.linkedin.com/in/roberth-antonio-843148427" target="_blank">
@@ -86,7 +85,6 @@
 
   <br><br>
   
-  <!-- Detalhe em azul no final da página -->
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="150" alt="divider">
 
 </div>
